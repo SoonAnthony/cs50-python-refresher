@@ -7,3 +7,9 @@ students = [
 # students has a list of dictionnaries
 # you know a dictionary because of curly braces at the beginning and at the end
 # so this dictionary has 3 words 'name', 'house' and 'patronus'
+
+for student in students:
+    print(student) # to see what is the list
+
+for student in students:
+    print(student["name"])  # to see the name of each student
