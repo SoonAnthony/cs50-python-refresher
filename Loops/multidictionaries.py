@@ -15,4 +15,4 @@ for student in students:
     print(student["name"])  # to see the name of each student
 print("To see the name, house and patronus of each student:")
 for student in students:
-    print(student["name"], student["house"], student["patronus"])
+    print(student["name"], student["house"], student["patronus"], sep=" ,")
