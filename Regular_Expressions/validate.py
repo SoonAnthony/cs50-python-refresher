@@ -1,5 +1,6 @@
 email = input("What's your email?")
-if "@" in email and "." in email:
-    print("Valid email address.")
+username, domain =email.split("@")
+if username and domain:
+    print("Valid email")
 else:
-    print("Invalid email address.")
+    print("Invalid email")
