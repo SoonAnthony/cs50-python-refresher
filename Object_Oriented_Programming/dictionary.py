@@ -1,6 +1,6 @@
 def main():
     student = get_student()
-    print(f"{student["name"]} lives in {student["house"]} and is a senior Software Engineer!")
+    print(f'{student["name"]} lives in {student["house"]} and is a senior Software Engineer!')
 
 def get_student():
     name = input("Enter your name:").strip()
